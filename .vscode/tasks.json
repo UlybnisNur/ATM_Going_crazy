@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build and run",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "${workspaceFolder}\\main.cpp",
+                "${workspaceFolder}\\Account.cpp",
+                "${workspaceFolder}\\Bank.cpp",
+                "${workspaceFolder}\\Card.cpp",
+                "-I",
+                "${workspaceFolder}",
+                "-g",
+                "-o",
+                "${workspaceFolder}\\output\\main.exe"
+            ],
+            "group": { "kind": "build", "isDefault": true },
+            "presentation": { "reveal": "always" },
+            "problemMatcher": "$gcc",
+            "detail": "Compiles all .cpp and produces output\\main.exe"
+        },
+        {
+            "label": "run executable",
+            "type": "shell",
+            "command": "${workspaceFolder}\\output\\main.exe",
+            "presentation": { "reveal": "always", "panel": "shared" }
+        }
+    ]
+}
